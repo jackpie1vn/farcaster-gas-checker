@@ -1,7 +1,10 @@
-fastapi==0.109.0
-uvicorn==0.27.0
-requests==2.31.0
-web3==6.15.1
-python-dotenv==1.0.0
-pydantic==2.5.3
-httpx==0.26.0
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+python-dotenv
+# nếu main.py import thêm thư viện nào (vd: requests, neynar-sdk, v.v.)
+# thì thêm từng dòng bên dưới:
+# requests
+# neynar
+
