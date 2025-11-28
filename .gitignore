@@ -1,0 +1,15 @@
+# === FRONTEND (Next.js) ===
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/.swc/
+
+# === BACKEND (Python) ===
+farcaster-gas-backend/__pycache__/
+farcaster-gas-backend/.venv/
+farcaster-gas-backend/env/
+*.pyc
+
+# === Hệ thống ===
+.DS_Store
+Thumbs.db
